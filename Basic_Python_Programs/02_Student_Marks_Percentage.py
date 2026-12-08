@@ -8,4 +8,4 @@ obtained_Marks = physics+chemistry+maths+english+computer
 total_percentage = (obtained_Marks * 100) / 500
 
 print("\nTotal Marks is =",obtained_Marks)
-print("Total Percentage is =",total_percentage,"%")
+print("Total Percentage is =",total_percentage,"%"
