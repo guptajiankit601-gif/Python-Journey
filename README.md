@@ -1,86 +1,104 @@
-# 🐍 Python Learning Journey | Python for AI/ML
+# 🐍 Python Learning Journey
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Language-Python-blue?logo=python&logoColor=white](https://img.shields.io/badge/Language-Python-blue?logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Course-CodeWithHarry-green](https://img.shields.io/badge/Course-CodeWithHarry-green)" />   \<img src="[https://img.shields.io/badge/Challenge-60%20Days-orange](https://img.shields.io/badge/Challenge-60%20Days-orange)" />   \<img src="[https://img.shields.io/badge/Status-In%20Progress-yellow](https://img.shields.io/badge/Status-In%20Progress-yellow)" /> \</p>
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Focus](https://img.shields.io/badge/Focus-AI%20%26%20ML-8A2BE2?style=for-the-badge)
+![Learning](https://img.shields.io/badge/Status-In%20Progress-2EA44F?style=for-the-badge)
+![Practice](https://img.shields.io/badge/Approach-Learn%20By%20Doing-orange?style=for-the-badge)
 
 ## 👋 About This Repository
 
 Welcome to my Python Programming Journey!
 
-I am a 3rd-year B.Tech CSE (AI & ML) student, and this repository documents my Python learning journey.
+I am a 3rd-year B.Tech Computer Science student specializing in Artificial Intelligence and Machine Learning.
 
-I am following the Python tutorial by CodeWithHarry and organizing my learning chapter-wise.
+This repository documents my journey of learning Python from fundamentals to advanced concepts through practical coding, problem-solving, and hands-on projects.
 
-This repository contains:
+My focus is on understanding concepts, writing clean code, improving programming skills, and gradually exploring the world of Artificial Intelligence and Machine Learning.
 
-- Chapter-wise Python programs
-- Practice sets and coding exercises
-- Programming concepts and notes
-- Python mini projects
-- Future AI/ML experiments
+## 🎯 Learning Goals
 
-My goal is to build strong Python fundamentals and gradually move towards Artificial Intelligence and Machine Learning.
+- Build strong Python programming fundamentals.
+- Understand Core and Advanced Python concepts.
+- Practice coding through chapter-wise exercises.
+- Develop problem-solving skills.
+- Build real-world Python projects.
+- Explore Data Science and Machine Learning.
 
-## 📚 Course Reference
+## 📚 Chapter-Wise Learning Roadmap
 
-**Instructor:** CodeWithHarry
+| Chapter | Topics | Status |
+|---|---|---|
+| 00 | Introduction to Programming | ⏳ Upcoming |
+| 01 | Modules, Comments & pip | ⏳ Upcoming |
+| 02 | Variables & Data Types | ⏳ Upcoming |
+| 03 | Strings | ⏳ Upcoming |
+| 04 | Lists & Tuples | ⏳ Upcoming |
+| 05 | Dictionaries & Sets | ⏳ Upcoming |
+| 06 | Conditional Expressions | ⏳ Upcoming |
+| 07 | Loops in Python | ⏳ Upcoming |
+| 08 | Functions & Recursion | ⏳ Upcoming |
+| 09 | File I/O | ⏳ Upcoming |
+| 10 | Object-Oriented Programming | ⏳ Upcoming |
+| 11 | Inheritance & More on OOP | ⏳ Upcoming |
+| 12 | Advanced Python – Part 1 | ⏳ Upcoming |
+| 13 | Advanced Python – Part 2 | ⏳ Upcoming |
 
-**Course:** Python Tutorial for Beginners in Hindi – Complete Python Course
+## 🚀 Projects
 
-**YouTube:** [https://www.youtube.com/watch?v=UrsmFxEIp5k](https://www.youtube.com/watch?v=UrsmFxEIp5k)
+| Project | Description | Status |
+|---|---|---|
+| Snake, Water, Gun | A simple Python game | ⏳ Upcoming |
+| Perfect Guess | Number guessing game | ⏳ Upcoming |
+| Jarvis | Python voice assistant project | ⏳ Upcoming |
+| Auto Reply Chatbot | Automated reply project | ⏳ Upcoming |
 
-## 🗺️ Chapter-wise Learning Roadmap
+## 🧠 Python for AI/ML
 
-| Chapter         | Topics                      | Status     |
-| --------------- | --------------------------- | ---------- |
-| Chapter 00      | Introduction to Programming | ⏳ Upcoming |
-| Chapter 01      | Modules, Comments & pip     | ⏳ Upcoming |
-| Chapter 02      | Variables & Data Types      | ⏳ Upcoming |
-| Chapter 03      | Strings                     | ⏳ Upcoming |
-| Chapter 04      | Lists & Tuples              | ⏳ Upcoming |
-| Chapter 05      | Dictionaries & Sets         | ⏳ Upcoming |
-| Chapter 06      | Conditional Expressions     | ⏳ Upcoming |
-| Chapter 07      | Loops in Python             | ⏳ Upcoming |
-| Chapter 08      | Functions & Recursion       | ⏳ Upcoming |
-| Project 01      | Snake, Water, Gun Game      | ⏳ Upcoming |
-| Chapter 09      | File I/O                    | ⏳ Upcoming |
-| Chapter 10      | Object-Oriented Programming | ⏳ Upcoming |
-| Chapter 11      | Inheritance & More on OOPs  | ⏳ Upcoming |
-| Project 02      | The Perfect Guess           | ⏳ Upcoming |
-| Chapter 12      | Advanced Python – Part 1    | ⏳ Upcoming |
-| Chapter 13      | Advanced Python – Part 2    | ⏳ Upcoming |
-| Mega Project 01 | Jarvis                      | ⏳ Upcoming |
-| Mega Project 02 | Auto Reply AI Chatbot       | ⏳ Upcoming |
+After building a strong Python foundation, I plan to explore:
 
-## 🛠️ Technologies & Tools
+| Technology | Purpose |
+|---|---|
+| NumPy | Numerical Computing |
+| Pandas | Data Analysis |
+| Matplotlib | Data Visualization |
+| Scikit-learn | Machine Learning |
+| TensorFlow | Deep Learning |
+| PyTorch | Deep Learning |
 
-- Python
-- Visual Studio Code
-- Git
-- GitHub
+## 🛠️ Tools & Technologies
 
-## 🎯 My Learning Goals
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-1. Build strong Python programming fundamentals.
-2. Understand Core and Advanced Python.
-3. Practice coding through chapter-wise exercises.
-4. Build practical Python projects.
-5. Learn NumPy, Pandas and Matplotlib.
-6. Start Machine Learning and AI projects.
+## 📂 Repository Structure
 
-## ⏰ Daily Learning Commitment
+```text
+Python-for-AI-ML-Journey/
+│
+├── 01-Modules-Comments-Pip/
+├── 02-Variables-and-Data-Types/
+├── 03-Strings/
+├── 04-Lists-and-Tuples/
+├── 05-Dictionaries-and-Sets/
+├── 06-Conditional-Expressions/
+├── 07-Loops/
+├── 08-Functions-and-Recursion/
+├── 09-File-IO/
+├── 10-Object-Oriented-Programming/
+├── 11-Inheritance-and-OOP/
+├── 12-Advanced-Python-Part-1/
+├── 13-Advanced-Python-Part-2/
+├── Projects/
+├── AI-ML-Extensions/
+└── README.md
+```
 
-- Python: 2 Hours Daily
-- C++ DSA: 1.5 Hours Daily
-- Challenge Duration: 60 Days
+## 📈 My Learning Philosophy
 
-I am continuing my C++ and DSA preparation alongside Python.
+> Learn the concepts. Write the code. Solve problems. Build projects. Keep improving.
 
-## 🚀 Learning Philosophy
+Every folder in this repository represents a step forward in my programming journey.
 
-> Don't just watch tutorials. Understand concepts, write code, solve problems, and build projects.
-
-This repository represents my learning, practice, mistakes, improvements, and progress.
-
----
-
-**Designed & Developed by Ankit Gupta ❤️**
+**Let's learn, build, and grow! 🚀**
