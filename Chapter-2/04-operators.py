@@ -18,6 +18,7 @@ print(d)
 e = 5>=5
 print(e)
 
+
 # Logical Operators
 
 f = True or False
