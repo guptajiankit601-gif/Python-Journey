@@ -28,9 +28,9 @@ My focus is on understanding concepts, writing clean code, improving programming
 
 | Chapter | Topics | Status |
 |---|---|---|
-| 00 | Introduction to Programming | ⏳ Upcoming |
-| 01 | Modules, Comments & pip | ⏳ Upcoming |
-| 02 | Variables & Data Types | ⏳ Upcoming |
+| 00 | Introduction to Programming | ✅ Completed |
+| 01 | Modules, Comments & pip | ✅ Completed |
+| 02 | Variables & Data Types | ✅ Completed |
 | 03 | Strings | ⏳ Upcoming |
 | 04 | Lists & Tuples | ⏳ Upcoming |
 | 05 | Dictionaries & Sets | ⏳ Upcoming |
@@ -42,6 +42,24 @@ My focus is on understanding concepts, writing clean code, improving programming
 | 11 | Inheritance & More on OOP | ⏳ Upcoming |
 | 12 | Advanced Python – Part 1 | ⏳ Upcoming |
 | 13 | Advanced Python – Part 2 | ⏳ Upcoming |
+
+## ✅ Recently Completed
+
+### Chapter 00 – Introduction to Programming
+- Programming Fundamentals
+- Introduction to Programming Concepts
+
+### Chapter 01 – Modules, Comments & pip
+- Python Modules
+- Built-in and External Modules
+- Installing Packages using pip
+- Python Comments
+
+### Chapter 02 – Variables & Data Types
+- Understanding Variables
+- Variable Declaration and Assignment
+- Python Data Types
+- Working with Different Data Types
 
 ## 🚀 Projects
 
@@ -75,25 +93,25 @@ After building a strong Python foundation, I plan to explore:
 ## 📂 Repository Structure
 
 ```text
-Python-for-AI-ML-Journey/
+Python-Journey/
 │
-├── 01-Modules-Comments-Pip/
-├── 02-Variables-and-Data-Types/
-├── 03-Strings/
-├── 04-Lists-and-Tuples/
-├── 05-Dictionaries-and-Sets/
-├── 06-Conditional-Expressions/
-├── 07-Loops/
-├── 08-Functions-and-Recursion/
-├── 09-File-IO/
-├── 10-Object-Oriented-Programming/
-├── 11-Inheritance-and-OOP/
-├── 12-Advanced-Python-Part-1/
-├── 13-Advanced-Python-Part-2/
+├── Chapter-1/
+│   ├── Main/
+│   └── Chapter-1-PS/
+│
 ├── Projects/
+│
 ├── AI-ML-Extensions/
+│
 └── README.md
 ```
+
+### 📁 Folder Organization
+
+- **Main:** Main Python programs and concept-wise code.
+- **Chapter-1-PS:** Chapter-wise practice questions and solutions.
+- **Projects:** Python projects built during the learning journey.
+- **AI-ML-Extensions:** Future AI/ML experiments and implementations.
 
 ## 📈 My Learning Philosophy
 
@@ -101,4 +119,6 @@ Python-for-AI-ML-Journey/
 
 Every folder in this repository represents a step forward in my programming journey.
 
-**Let's learn, build, and grow! 🚀**
+I believe in learning through consistency, hands-on practice, and continuous improvement.
+
+**One concept at a time. One step closer to AI/ML. 🚀**
