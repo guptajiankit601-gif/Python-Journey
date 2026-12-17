@@ -31,12 +31,12 @@ My focus is on understanding concepts, writing clean code, improving programming
 | 00 | Introduction to Programming | ✅ Completed |
 | 01 | Modules, Comments & pip | ✅ Completed |
 | 02 | Variables & Data Types | ✅ Completed |
-| 03 | Strings | ⏳ Upcoming |
-| 04 | Lists & Tuples | ⏳ Upcoming |
-| 05 | Dictionaries & Sets | ⏳ Upcoming |
-| 06 | Conditional Expressions | ⏳ Upcoming |
-| 07 | Loops in Python | ⏳ Upcoming |
-| 08 | Functions & Recursion | ⏳ Upcoming |
+| 03 | Strings | ✅ Completed |
+| 04 | Lists & Tuples | ✅ Completed |
+| 05 | Dictionaries & Sets | ✅ Completed |
+| 06 | Conditional Statements | ✅ Completed |
+| 07 | Loops in Python | ✅ Completed |
+| 08 | Functions & Recursion | ✅ Completed |
 | 09 | File I/O | ⏳ Upcoming |
 | 10 | Object-Oriented Programming | ⏳ Upcoming |
 | 11 | Inheritance & More on OOP | ⏳ Upcoming |
@@ -60,6 +60,53 @@ My focus is on understanding concepts, writing clean code, improving programming
 - Variable Declaration and Assignment
 - Python Data Types
 - Working with Different Data Types
+
+### Chapter 03 – Strings
+- String Creation and Operations
+- String Length using `len()`
+- String Methods: `upper()`, `lower()`, `capitalize()`, `title()`, `replace()`
+- String Slicing
+- String Reversal using `[::-1]`
+
+### Chapter 04 – Lists & Tuples
+- Creating and Accessing Lists
+- List Indexing and Slicing
+- List Methods and Operations
+- Updating and Modifying Lists
+- Creating and Accessing Tuples
+- Tuple Indexing and Operations
+
+### Chapter 05 – Dictionaries & Sets
+- Creating and Accessing Dictionaries
+- Key-Value Pairs
+- Dictionary Methods and Operations
+- Creating and Accessing Sets
+- Set Methods and Operations
+- Union, Intersection and Difference
+
+### Chapter 06 – Conditional Statements
+- `if` Statements
+- `if-else` Statements
+- `if-elif-else` Statements
+- Nested Conditional Statements
+- Comparison and Logical Operators
+- Practical Conditional Problem-Solving
+
+### Chapter 07 – Loops in Python
+- `for` Loops
+- `while` Loops
+- `range()` Function
+- Loop Iteration
+- Practical Loop-Based Problems
+
+### Chapter 08 – Functions & Recursion
+- Defining and Calling Functions
+- Function Arguments and Parameters
+- Return Statements
+- Default Arguments
+- Understanding Recursion
+- Recursive Functions
+- Basic Recursion Problems
 
 ## 🚀 Projects
 
