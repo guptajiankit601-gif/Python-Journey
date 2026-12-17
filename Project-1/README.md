@@ -83,4 +83,4 @@ Through this project, I practiced:
 
 ---
 
-**Developed with ❤️ using Python**
+
