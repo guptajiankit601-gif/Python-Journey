@@ -1,0 +1,9 @@
+base = int(input("Enter the base: "))
+exponent = int(input("Enter the Exponent: "))
+
+result = 1  
+
+for i in range(1,exponent+1):
+    result = result * base
+
+print("Answer is:",result)
