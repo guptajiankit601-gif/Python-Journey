@@ -2,8 +2,8 @@
 
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Focus](https://img.shields.io/badge/Focus-AI%20%26%20ML-8A2BE2?style=for-the-badge)
-![Learning](https://img.shields.io/badge/Status-In%20Progress-2EA44F?style=for-the-badge)
-![Practice](https://img.shields.io/badge/Approach-Learn%20By%20Doing-orange?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-In%20Progress-2EA44F?style=for-the-badge)
+![Learning](https://img.shields.io/badge/Approach-Learn%20By%20Doing-orange?style=for-the-badge)
 
 ## 👋 About This Repository
 
@@ -11,18 +11,21 @@ Welcome to my Python Programming Journey!
 
 I am a 3rd-year B.Tech Computer Science student specializing in Artificial Intelligence and Machine Learning.
 
-This repository documents my journey of learning Python from fundamentals to advanced concepts through practical coding, problem-solving, and hands-on projects.
+This repository documents my journey of learning Python, starting from programming fundamentals and progressing towards advanced concepts, problem-solving, and real-world development.
 
-My focus is on understanding concepts, writing clean code, improving programming skills, and gradually exploring the world of Artificial Intelligence and Machine Learning.
+My goal is to build a strong programming foundation, write clean and efficient code, strengthen logical thinking, and eventually apply Python to Artificial Intelligence and Machine Learning.
+
+Here, I regularly upload my learning progress, chapter-wise practice problems, coding exercises, and practical projects.
 
 ## 🎯 Learning Goals
 
 - Build strong Python programming fundamentals.
+- Develop logical thinking and problem-solving skills.
 - Understand Core and Advanced Python concepts.
 - Practice coding through chapter-wise exercises.
-- Develop problem-solving skills.
+- Write clean, readable, and efficient code.
 - Build real-world Python projects.
-- Explore Data Science and Machine Learning.
+- Explore Data Science, Machine Learning, and Deep Learning.
 
 ## 📚 Chapter-Wise Learning Roadmap
 
@@ -43,63 +46,90 @@ My focus is on understanding concepts, writing clean code, improving programming
 | 12 | Advanced Python – Part 1 | ⏳ Upcoming |
 | 13 | Advanced Python – Part 2 | ⏳ Upcoming |
 
-## ✅ Recently Completed
+## ✅ Completed Learning Chapters
 
-### Chapter 00 – Introduction to Programming
+<details>
+<summary><b>Chapter 00 – Introduction to Programming</b></summary>
+
 - Programming Fundamentals
 - Introduction to Programming Concepts
+</details>
 
-### Chapter 01 – Modules, Comments & pip
+<details>
+<summary><b>Chapter 01 – Modules, Comments & pip</b></summary>
+
 - Python Modules
 - Built-in and External Modules
 - Installing Packages using pip
 - Python Comments
+</details>
 
-### Chapter 02 – Variables & Data Types
+<details>
+<summary><b>Chapter 02 – Variables & Data Types</b></summary>
+
 - Understanding Variables
 - Variable Declaration and Assignment
 - Python Data Types
 - Working with Different Data Types
+</details>
 
-### Chapter 03 – Strings
+<details>
+<summary><b>Chapter 03 – Strings</b></summary>
+
 - String Creation and Operations
 - String Length using `len()`
 - String Methods: `upper()`, `lower()`, `capitalize()`, `title()`, `replace()`
 - String Slicing
 - String Reversal using `[::-1]`
+</details>
 
-### Chapter 04 – Lists & Tuples
+<details>
+<summary><b>Chapter 04 – Lists & Tuples</b></summary>
+
 - Creating and Accessing Lists
 - List Indexing and Slicing
 - List Methods and Operations
 - Updating and Modifying Lists
 - Creating and Accessing Tuples
 - Tuple Indexing and Operations
+</details>
 
-### Chapter 05 – Dictionaries & Sets
+<details>
+<summary><b>Chapter 05 – Dictionaries & Sets</b></summary>
+
 - Creating and Accessing Dictionaries
 - Key-Value Pairs
 - Dictionary Methods and Operations
 - Creating and Accessing Sets
 - Set Methods and Operations
 - Union, Intersection and Difference
+</details>
 
-### Chapter 06 – Conditional Statements
+<details>
+<summary><b>Chapter 06 – Conditional Statements</b></summary>
+
 - `if` Statements
 - `if-else` Statements
 - `if-elif-else` Statements
 - Nested Conditional Statements
 - Comparison and Logical Operators
 - Practical Conditional Problem-Solving
+</details>
 
-### Chapter 07 – Loops in Python
+<details>
+<summary><b>Chapter 07 – Loops in Python</b></summary>
+
 - `for` Loops
 - `while` Loops
 - `range()` Function
 - Loop Iteration
+- Nested Loops
 - Practical Loop-Based Problems
+</details>
 
-### Chapter 08 – Functions & Recursion
+<details>
+<summary><b>Chapter 08 – Functions & Recursion</b></summary>
+
 - Defining and Calling Functions
 - Function Arguments and Parameters
 - Return Statements
@@ -107,28 +137,36 @@ My focus is on understanding concepts, writing clean code, improving programming
 - Understanding Recursion
 - Recursive Functions
 - Basic Recursion Problems
+</details>
 
-## 🚀 Projects
+## 🚀 Python Projects
+
+### ✅ Completed Projects
 
 | Project | Description | Status |
 |---|---|---|
-| Snake, Water, Gun | A simple Python game | ⏳ Upcoming |
-| Perfect Guess | Number guessing game | ⏳ Upcoming |
-| Jarvis | Python voice assistant project | ⏳ Upcoming |
-| Auto Reply Chatbot | Automated reply project | ⏳ Upcoming |
+| Snake, Water, Gun | A Python-based command-line game | ✅ Completed |
+
+### ⏳ Upcoming Projects
+
+| Project | Description | Status |
+|---|---|---|
+| Perfect Guess | Number Guessing Game | ⏳ Upcoming |
+| Jarvis | Python Voice Assistant | ⏳ Upcoming |
+| Auto Reply Chatbot | Automated Reply System | ⏳ Upcoming |
 
 ## 🧠 Python for AI/ML
 
-After building a strong Python foundation, I plan to explore:
+After building a strong foundation in Python, I plan to explore the following technologies:
 
 | Technology | Purpose |
 |---|---|
 | NumPy | Numerical Computing |
-| Pandas | Data Analysis |
+| Pandas | Data Analysis and Manipulation |
 | Matplotlib | Data Visualization |
 | Scikit-learn | Machine Learning |
 | TensorFlow | Deep Learning |
-| PyTorch | Deep Learning |
+| PyTorch | Deep Learning and Neural Networks |
 
 ## 🛠️ Tools & Technologies
 
@@ -142,11 +180,18 @@ After building a strong Python foundation, I plan to explore:
 ```text
 Python-Journey/
 │
-├── Chapter-1/
-│   ├── Main/
-│   └── Chapter-1-PS/
+├── Chapter-00/
+├── Chapter-01/
+├── Chapter-02/
+├── Chapter-03/
+├── Chapter-04/
+├── Chapter-05/
+├── Chapter-06/
+├── Chapter-07/
+├── Chapter-08/
 │
 ├── Projects/
+│   └── Snake-Water-Gun/
 │
 ├── AI-ML-Extensions/
 │
@@ -155,17 +200,20 @@ Python-Journey/
 
 ### 📁 Folder Organization
 
-- **Main:** Main Python programs and concept-wise code.
-- **Chapter-1-PS:** Chapter-wise practice questions and solutions.
-- **Projects:** Python projects built during the learning journey.
-- **AI-ML-Extensions:** Future AI/ML experiments and implementations.
+- **Chapter Folders:** Concept-wise Python programs and chapter-wise practice problems.
+- **Projects:** Practical Python projects developed during the learning journey.
+- **AI-ML-Extensions:** Future Data Science, AI/ML experiments, and implementations.
 
 ## 📈 My Learning Philosophy
 
-> Learn the concepts. Write the code. Solve problems. Build projects. Keep improving.
+> Learn the concepts. Understand the logic. Write the code. Solve problems. Build projects. Keep improving.
 
-Every folder in this repository represents a step forward in my programming journey.
+I believe programming is not just about writing code; it is about understanding problems and developing the ability to solve them.
 
-I believe in learning through consistency, hands-on practice, and continuous improvement.
+Every chapter, practice problem, and project in this repository represents another step towards becoming a better programmer.
 
-**One concept at a time. One step closer to AI/ML. 🚀**
+**One concept at a time. One problem at a time. One step closer to AI/ML. 🚀**
+
+---
+
+⭐ If you find this repository useful, feel free to explore it and follow my learning journey.
